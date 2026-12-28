@@ -1,6 +1,6 @@
 
 # Maintainer: Saeed Badreldin
-pkgname=hel-calamares-config-lts
+pkgname=calamares-nema
 _destname1="/etc"
 pkgver=1.0
 pkgrel=1
