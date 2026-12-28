@@ -1,1 +1,2 @@
-Helwan Linux Dev Atlus Edition with linux-lts kernel
+Helwan : Linux Nema Desktop 
+Kernel : linux-lts kernel
