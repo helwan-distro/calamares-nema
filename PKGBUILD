@@ -3,7 +3,7 @@
 pkgname=calamares-nema
 _destname1="/etc"
 pkgver=1.0
-pkgrel=1
+pkgrel=2
 pkgdesc="calamares for Helwan Linux"
 arch=('any')
 url="https://github.com/helwan-distro/calamares-nema"
